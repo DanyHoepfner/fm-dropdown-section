@@ -1,1 +1,0 @@
-(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[177],{347:()=>{},1885:e=>{e.exports={style:{fontFamily:"'Epilogue', 'Epilogue Fallback'",fontStyle:"normal"},className:"__className_b8b4b1"}},1963:(e,l,s)=>{Promise.resolve().then(s.t.bind(s,1885,23)),Promise.resolve().then(s.t.bind(s,347,23))}},e=>{e.O(0,[639,441,964,358],()=>e(e.s=1963)),_N_E=e.O()}]);
