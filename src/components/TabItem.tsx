@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-type TabItemProps = { icon: object; text: string; alternative: string };
+type TabItemProps = { icon: string; text: string; alternative: string };
 const TabItem = ({ icon, text, alternative }: TabItemProps) => {
   return (
     <Link
